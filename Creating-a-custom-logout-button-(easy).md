@@ -1,0 +1,1 @@
+You just have to create a link to the file `/steamauth/logout.php`.
