@@ -6,4 +6,3 @@ And then only in the file/page where you redirect just add another `header()` st
 
 Hope I helped! :)
 
-:+1: BigSeeProduction
