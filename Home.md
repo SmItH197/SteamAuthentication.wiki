@@ -1,1 +1,1 @@
-Welcome to the SteamAuthentication wiki!
+**Welcome To The SteamAuthentication Wiki!**
