@@ -12,7 +12,7 @@
 
 
 
-#### 2. Now to display it as an image you can use something like the following: '''
+#### 2. Now to display it as an image you can use something like the following: 
 
  `echo '<img src="'.$steamprofile['avatar'].'" title="" alt="" />';     `
       
