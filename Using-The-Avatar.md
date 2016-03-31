@@ -2,7 +2,7 @@
 
 ###### **This assumes you have installed it correctly**
 
-#### 1. to get a users avatar URL use on of the following:
+#### 1. to get a users avatar URL use one of the following:
 ```php
 $steamprofile['avatar'] //Displays the avatar with the dimensions: 32x32px      
 
