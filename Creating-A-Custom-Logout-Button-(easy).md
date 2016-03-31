@@ -1,7 +1,7 @@
-You just have to create a link or button that links to the file `steamauth/logout.php`.
+You just have to create a link or button that links to `?logout`.
 
 Examples:
 
-`<a href="steamauth/logout.php">Log out</a>`
+`<a href="?logout">Log out</a>`
 
-`<button onclick="location = 'steamauth/logout.php'">Log out</button>`
+`<form action="" method="GET"><button type="submit" name="logout">Log out</button></form>`
