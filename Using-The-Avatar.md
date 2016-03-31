@@ -1,8 +1,8 @@
-## **This will show you how to display a logged in users avatar!**
+## **This will show you how to display a logged in user's avatar!**
 
 ###### **This assumes you have installed it correctly**
 
-#### 1. to get a users avatar URL use one of the following:
+#### 1. To get a user's avatar URL use one of the following:
 ```php
 $steamprofile['avatar'] //Displays the avatar with the dimensions: 32x32px      
 
