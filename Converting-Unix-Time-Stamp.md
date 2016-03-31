@@ -13,4 +13,4 @@
 `?>`
 
 ######Tips and Tricks:        
-* Place gm in front of date to get the GMT date/time
+* Use gmdate() to get the GMT date/time
