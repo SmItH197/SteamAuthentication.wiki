@@ -1,3 +1,5 @@
+#### Set Default/Local Timezone with: [`date_default_timezone_set(/*timezone_identifier*/);`](http://php.net/manual/en/function.date-default-timezone-set.php)
+
 ####In order to convert the unix timestamp from its unix time to your local time you need to add the following code where you would like to convert it:      
 #####**For Last Log Off:**       
 ```PHP
