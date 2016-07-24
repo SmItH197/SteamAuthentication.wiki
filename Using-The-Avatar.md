@@ -1,6 +1,6 @@
 ## **This will show you how to display a logged in user's avatar!**
 
-###### **This assumes you have installed it correctly**
+###### **This assumes you have installed the library correctly**
 
 #### 1. To get a user's avatar URL use one of the following:
 ```php
