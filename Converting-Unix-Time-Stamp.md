@@ -13,7 +13,7 @@ echo date("Y-m-d\TH:i:s\Z", $steamprofile['timecreated']);
 ```
 ##### Set Default/Local Timezone with:
 ```php
-[`date_default_timezone_set(/*timezone_identifier*/);`]
+date_default_timezone_set(/*timezone_identifier*/);
 ```
 More info about the set timezone code listed above on this website: http://php.net/manual/en/function.date-default-timezone-set.php
 ######Tips and Tricks:        
