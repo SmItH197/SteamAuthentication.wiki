@@ -1,2 +1,1 @@
-##### SteamAuthentication GitHub Library Wiki 
-###### _2018_
+###### SteamAuthentication GitHub Library Wiki
